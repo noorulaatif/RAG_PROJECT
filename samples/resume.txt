@@ -1,0 +1,27 @@
+Asha Verma (sample, fictional)
+asha.verma@example.com | +91 90000 00000 | Pune
+
+SUMMARY
+Final-year Computer Science student interested in backend and AI development.
+
+SKILLS
+Python, Java, SQL, Flask, MySQL, Git, HTML, CSS, Machine Learning, Data Structures
+
+PROJECTS
+Library Management API
+- Built REST APIs with Flask and MySQL to manage books and members for 500+ records
+- Designed 6 database tables and optimised SQL queries, cutting search time by 40%
+College FAQ Chatbot
+- Developed a chatbot in Python that retrieves answers from college documents using embeddings and an LLM
+- Tested the chatbot with 60 users and improved answer quality from their feedback
+
+EXPERIENCE
+Web Development Intern, Example Softworks, June 2026 - August 2026
+- Implemented responsive pages and fixed bugs with a team of 4 developers
+- Used Git for version control and code reviews
+
+EDUCATION
+B.E. Computer Science, Example Institute of Technology, 2027, CGPA 8.4
+
+CERTIFICATIONS
+Introduction to Machine Learning, online course, 2025

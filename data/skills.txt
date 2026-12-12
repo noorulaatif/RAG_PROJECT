@@ -1,0 +1,135 @@
+# One skill per line: Canonical name | alias | alias
+# Start an alias with = to match it case-sensitively. Add your own domain skills here.
+# Programming
+Python
+Java | =Core Java
+JavaScript | =JS | ECMAScript
+TypeScript
+C++ | CPP
+C# | C Sharp
+=C | C programming | C language
+=Go | Golang
+=R | R programming
+Rust
+PHP
+Ruby
+Kotlin
+Swift
+Scala
+SQL
+HTML | HTML5
+CSS | CSS3
+Bash | Shell scripting
+# Web and mobile
+React | React.js | ReactJS
+Angular
+Vue.js | =Vue | VueJS
+Next.js | NextJS
+Node.js | NodeJS | =Node
+Express.js | ExpressJS | =Express
+Django
+Flask
+FastAPI
+Spring Boot | SpringBoot | =Spring
+.NET | ASP.NET | dotnet
+REST APIs | REST API | RESTful | REST services
+GraphQL
+Tailwind CSS | Tailwind
+Bootstrap
+Android
+iOS
+Flutter
+React Native
+Microservices | microservice
+# Data and databases
+MySQL
+PostgreSQL | Postgres
+MongoDB
+Redis
+Oracle
+SQLite
+Elasticsearch
+Pandas
+NumPy
+Excel | MS Excel | Microsoft Excel
+Power BI | PowerBI
+Tableau
+Data Analysis | data analytics
+Data Visualization | data visualisation
+Statistics | statistical analysis
+ETL | data pipelines | data pipeline
+Apache Spark | PySpark | =Spark
+Hadoop
+Kafka
+Airflow
+Snowflake
+# AI and ML
+Machine Learning | =ML
+Deep Learning
+NLP | natural language processing
+Computer Vision
+LLM | LLMs | large language models | large language model
+RAG | retrieval augmented generation
+Prompt Engineering
+LangChain
+Vector Databases | vector database | ChromaDB | Pinecone | FAISS
+TensorFlow
+PyTorch
+Keras
+Scikit-learn | sklearn | scikit learn
+OpenCV
+Hugging Face | HuggingFace
+MLOps
+# Cloud and tools
+AWS | Amazon Web Services
+Azure
+GCP | Google Cloud
+Docker
+Kubernetes | K8s
+Jenkins
+CI/CD | CICD | continuous integration
+Terraform
+Linux
+Git | GitHub | GitLab
+Jira
+Postman
+Figma
+Selenium
+Unit Testing | unit tests | PyTest | JUnit
+Agile | Scrum
+Cybersecurity | cyber security | information security
+Networking | TCP/IP
+# CS fundamentals
+Data Structures | DSA
+Algorithms
+OOP | object oriented programming | object-oriented
+DBMS | database management
+Operating Systems | operating system
+System Design
+# Business and professional
+Communication
+Teamwork | collaboration | team player
+Leadership
+Problem Solving
+Time Management
+Project Management
+Stakeholder Management
+Business Analysis
+Digital Marketing
+SEO | search engine optimization
+Content Writing | copywriting
+Social Media Marketing
+Sales
+CRM | Salesforce
+Customer Service | customer support
+Accounting
+Financial Analysis | financial modelling | financial modeling
+Tally
+SAP
+Recruitment | talent acquisition
+UI/UX | UI UX | user experience
+Graphic Design
+Photoshop
+AutoCAD
+SolidWorks
+MATLAB

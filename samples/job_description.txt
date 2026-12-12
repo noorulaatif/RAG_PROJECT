@@ -1,0 +1,15 @@
+Job Title: Junior AI/Backend Developer
+
+Responsibilities:
+- Build REST APIs in Python using FastAPI or Flask
+- Develop LLM applications that use retrieval augmented generation and vector databases
+- Write SQL queries and design database tables in PostgreSQL
+- Package and deploy services with Docker on AWS
+- Write unit tests and take part in code reviews
+
+Requirements:
+- Bachelor's degree in Computer Science or a related field
+- Good understanding of data structures and algorithms
+- Experience with Git and Linux
+- Basic knowledge of machine learning
+- Strong communication skills and ability to work in a team
