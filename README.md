@@ -1,4 +1,5 @@
 # RAG ATS Resume Checker
+**Live demo:** https://noor-ats-checker.streamlit.app
 
 Upload a resume and paste a job description. You get an ATS-style score, the matched and
 missing skills, the resume lines that support each job requirement, and optional AI feedback.
